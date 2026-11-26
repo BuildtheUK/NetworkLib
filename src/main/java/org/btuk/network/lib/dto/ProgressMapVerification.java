@@ -14,5 +14,6 @@ import lombok.Setter;
 public class ProgressMapVerification extends AbstractTransferObject{
 
     private String Sender;
+    private Integer code;
 
 }
